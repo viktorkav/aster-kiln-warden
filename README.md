@@ -1,5 +1,7 @@
 # Aster — Kiln Warden
 
+> Faz parte da [base de IA do ViktorKav](https://github.com/viktorkav/ia), com prompts, skills e projetos inteiros para usar como ponto de partida.
+
 Platformer de ação 2D que roda no navegador, feito para o canal
 [ViktorKav](https://www.youtube.com/@ViktorKav). Uma fase completa, de ponta a
 ponta, terminando num chefe.
